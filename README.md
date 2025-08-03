@@ -2,7 +2,7 @@
 
 <p>
 Welcome to my project repository!<br/>
-I'm <strong>Majd Zouaoui</strong>, a BUSINESS COMPUTING student and Python enthusiast from Tunisia 🇹🇳.  
+I'm <strong>Majd Zouaoui</strong>, a BUSINESS COMPUTING student and AI enthusiast from Tunisia 🇹🇳.  
 This is a simple console-based banking system written in pure Python, designed as a learning project to practice basic programming concepts.
 </p>
 
@@ -35,6 +35,8 @@ It does **not** use a database — data is stored only during program execution 
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="C" src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" />
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
