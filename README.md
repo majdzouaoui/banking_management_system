@@ -50,7 +50,7 @@ Make sure you have Python installed (Python 3.6 or higher).
 
 ```bash
 # Clone the repository
-git clone https://github.com/YourUsername/banking_management_system.git
+git clone https://github.com/majdzouaoui/banking_management_system.git
 
 # Navigate into the project folder
 cd banking_management_system
